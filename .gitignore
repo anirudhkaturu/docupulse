@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Frontend & Backend Dependencies
+node_modules/
+
+# TypeScript/Vite Build Outputs
+dist/
+build/
+
+# Python Virtual Environment & Caches
+python_worker/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Editor configurations
+.vscode/
+.idea/
