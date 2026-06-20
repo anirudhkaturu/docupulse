@@ -22,3 +22,6 @@ python_worker/.venv/
 # Editor configurations
 .vscode/
 .idea/
+
+# server 
+uploads/
